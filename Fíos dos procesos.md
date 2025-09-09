@@ -1,0 +1,84 @@
+# Fíos dos procesos
+
+- Un fío é unha unidade de execución dentro dun proceso.
+
+- É unha subtarefa dentro dun proceso, que pode executarse de xeito **concurrente** con outros procesos.
+
+- Todos os procesos comparten a mesma memoria e recursos (arquivos abertos, variables...) pero teñen un comportamento diferente.
+
+  
+
+## Comandos: Exemplo co firefox
+
+- Obter o pid do firefox e ver os seus threads 
+
+
+
+```bash
+dani@teis-laptop02:~$ pidof firefox
+32727 32525
+dani@teis-laptop02:~$ cat /proc/32525/status| grep Threads
+Threads:	125
+
+```
+
+- Ver con ps os fíos dun proceso (32525)
+
+![Fios dos procesos - Comando ps](./Fios dos procesos - Comando ps.png)
+
+- Monitorizar os fíos dun proceso: top -p 32525 -H
+
+  ![Fios dos procesos - Comando top](./Fios dos procesos - Comando top.png)
+
+- Abrín varias penstañas de Firefox con Youtube, Marca, Faro de Vigo...
+
+![Fios dos procesos - Comando top con Carga](./Fios dos procesos - Comando top con Carga.png)
+
+## A analoxía do restaurante
+
+### O restaturante como proceso
+
+Imaxina que un proceso é como un restaurante:
+
+-  Ten a súa cociña (memoria)
+- Ten os seus utensilios e alimentos (recursos do sistema)
+- Ten os seus empregados (executores de tarefas)
+
+### Os empregados como fíos
+
+Os empregados traballan ao mesmo tempo 
+
+- Un cociña.
+- Outro atende as mesas.
+- Outro pon as bebidas e cafés.
+
+Cada empregado fai a sua tarefa de xeito independente (como un fío), pero todos comparten o mesmo no mesmo restaurante e comparten a cociña e os recursos.
+
+## Exercicio
+
+- [ ] Investiga que é apache2.
+- [ ] Instala apache2 no teu anfitrión.
+- [ ] Comproba co navegador que chegas o teu servidor web http://localhost. 
+- [ ] Consulta os pids do apache2 con pidof.
+- [ ] Monitoriza os fíos de apache2 en tempo real. Deberías ver algo similar a:
+
+
+
+![Fios dos procesos - Top apache2](./Fios dos procesos - Top apache2.png)
+
+
+
+- [ ] Lanza dende outra terminal un con programa **ab**(Apache Bechmark) un bechmark. Observa como sube a carga dos fíos. Deberías ver algo similar a:
+
+  
+
+   ![Fios dos procesos - Comando ab](./Fios dos procesos - Comando ab.png)
+
+![Fios dos procesos - Top apache2 - Con carga](./Fios dos procesos - Top apache2 - Con carga.png)
+
+- [ ] Busca como baixar o número de fíos na configuración do apache2. Cambia os valores de **ThreadsPerChild** e **MaxRequestWorkers** a 5.
+- [ ] Reinicia o servizo apache2.
+- [ ] Repite as probas de monitorización e de carda do servidor.
+
+
+
