@@ -72,7 +72,7 @@ Cada empregado fai a sua tarefa de xeito independente (como un fío), pero todos
 
   
 
-   ![Fios dos procesos - Comando ab](./Fios dos procesos - Comando ab.png)
+   ![Fios dos procesos - Comando ab](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20ab.png?raw=true)
 
 ![Fios dos procesos - Top apache2 - Con carga](./Fios dos procesos - Top apache2 - Con carga.png)
 
