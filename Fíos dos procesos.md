@@ -24,15 +24,15 @@ Threads:	125
 
 - Ver con ps os fíos dun proceso (32525)
 
-![Fios dos procesos - Comando ps](./Fios dos procesos - Comando ps.png)
+![Fios dos procesos - Comando ps](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20ps.png?raw=true)
 
 - Monitorizar os fíos dun proceso: top -p 32525 -H
 
-  ![Fios dos procesos - Comando top](./Fios dos procesos - Comando top.png)
+  ![Fios dos procesos - Comando top](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20top.png?raw=true)
 
 - Abrín varias penstañas de Firefox con Youtube, Marca, Faro de Vigo...
 
-![Fios dos procesos - Comando top con Carga](./Fios dos procesos - Comando top con Carga.png)
+![Fios dos procesos - Comando top con Carga](![Fios dos procesos - Comando top con Carga.png](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20top%20con%20Carga.png?raw=true))
 
 ## A analoxía do restaurante
 
@@ -64,7 +64,7 @@ Cada empregado fai a sua tarefa de xeito independente (como un fío), pero todos
 
 
 
-![Fios dos procesos - Top apache2](./Fios dos procesos - Top apache2.png)
+![Fios dos procesos - Top apache2](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Top%20apache2.png?raw=true)
 
 
 
@@ -74,7 +74,7 @@ Cada empregado fai a sua tarefa de xeito independente (como un fío), pero todos
 
    ![Fios dos procesos - Comando ab](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20ab.png?raw=true)
 
-![Fios dos procesos - Top apache2 - Con carga](./Fios dos procesos - Top apache2 - Con carga.png)
+![Fios dos procesos - Top apache2 - Con carga](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Top%20apache2%20-%20Con%20carga.png?raw=true)
 
 - [ ] Busca como baixar o número de fíos na configuración do apache2. Cambia os valores de **ThreadsPerChild** e **MaxRequestWorkers** a 5.
 - [ ] Reinicia o servizo apache2.
