@@ -26,13 +26,19 @@ Threads:	125
 
 ![Fios dos procesos - Comando ps](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20ps.png?raw=true)
 
+
+
+Que é a columna LWP?
+
+
+
 - Monitorizar os fíos dun proceso: top -p 32525 -H
 
   ![Fios dos procesos - Comando top](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20top.png?raw=true)
 
 - Abrín varias penstañas de Firefox con Youtube, Marca, Faro de Vigo...
 
-![Fios dos procesos - Comando top con Carga](![Fios dos procesos - Comando top con Carga.png](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20top%20con%20Carga.png?raw=true))
+![Fios dos procesos - Comando top con Carga](https://github.com/danimedin/Fios_dos_procesos/blob/main/Fios%20dos%20procesos%20-%20Comando%20top%20con%20Carga.png?raw=true)
 
 ## A analoxía do restaurante
 
@@ -78,7 +84,7 @@ Cada empregado fai a sua tarefa de xeito independente (como un fío), pero todos
 
 - [ ] Busca como baixar o número de fíos na configuración do apache2. Cambia os valores de **ThreadsPerChild** e **MaxRequestWorkers** a 5.
 - [ ] Reinicia o servizo apache2.
-- [ ] Repite as probas de monitorización e de carda do servidor.
+- [ ] Repite as probas de monitorización e de carga do servidor.
 
 
 
